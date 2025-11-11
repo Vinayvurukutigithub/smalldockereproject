@@ -1,2 +1,2 @@
 FROM httpd
-COPY index.html
+COPY index.html .
