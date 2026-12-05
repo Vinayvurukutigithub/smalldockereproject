@@ -1,2 +1,2 @@
-FROM httpd
+FROM https
 COPY index.html .
